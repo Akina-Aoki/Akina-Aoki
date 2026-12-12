@@ -60,6 +60,7 @@
 
 | Repository | Description |
 | :--- | :--- |
+| [🤖 AI Ops RAG Project Study Buddy](https://github.com/christocar/Study-Buddy-RAG_DE25) | Source-agnostic RAG study buddy: upload PDFs, notes and YouTube links, ask questions and get answers with traceable sources. FastAPI, Streamlit, PydanticAI, Postgres, LanceDB. Group project, DE25. |
 | [🚀 LECTURE: AI Ops](https://github.com/Akina-Aoki/ai_ops_lecture) | Notes and code from the AIOps course: building LLM apps with PydanticAI, from a first API call to structured output, FastAPI, a chatbot, tool use and multi-agent handoff. |
 | [✈️ Flight Punctuality Swedavia](https://github.com/indiramahadiva/Flight-punctuality_4_DE25) | Modern data stack for analysing flight delays at Swedish airports: dlt, Snowflake, dbt, Dagster and Streamlit, deployed on Azure. |
 | [🌟LECTURE: Data Warehouse Lifecycle](https://github.com/Akina-Aoki/AiraTheSnowFairy) | Modern Data Stack Lectture Repo: dlt, dbt, dagster, snowflake, python, azure, streamlit. |
